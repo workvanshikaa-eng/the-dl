@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Distrute — A TDL product</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Fraunces:ital,wght@0,400;0,500;1,400&family=EB+Garamond:ital,wght@0,400;1,400&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>
+  /* Distrute uses moss-green as its accent, replacing forest in this page only */
+  body { --forest: #1D9E75; --forest-2: #2BC18F; }
+</style>
+</head>
+<body>
+<div id="nav-host"></div>
+
+<!-- HERO -->
+<header class="section">
+  <div class="container">
+    <div class="flex items-center gap-12 mb-32">
+      <span class="dot-live"></span>
+      <span class="eyebrow" style="color:#1D9E75;font-weight:500;">Distrute &nbsp;/&nbsp; A TDL product · Early access</span>
+    </div>
+    <h1 class="display" style="max-width:16ch;">
+      The campaign layer for <span class="italic-serif" style="color:#1D9E75;">SaaS distribution</span>.
+    </h1>
+    <p class="lede mt-32" style="max-width:60ch;">
+      Find B2B creators across LinkedIn, podcasts, newsletters, and Reddit. Build your campaign. Launch distribution — all from one place.
+    </p>
+    <div class="flex gap-12 mt-32 flex-wrap">
+      <a href="#waitlist" class="btn" style="background:#1D9E75;">Join as a founder <span class="arrow">→</span></a>
+      <a href="#waitlist" class="btn btn-ghost">Join as a creator</a>
+    </div>
+  </div>
+</header>
+
+<!-- PRODUCT MOCK -->
+<section class="section-tight">
+  <div class="container-wide">
+    <div style="background:var(--cream);border:1px solid var(--hair);border-radius:14px;padding:clamp(24px,4vw,56px);">
+      <div style="background:var(--paper);border:1px solid var(--hair);border-radius:10px;overflow:hidden;box-shadow:0 28px 56px -32px rgba(11,20,16,0.3);">
+        <!-- Window chrome -->
+        <div style="padding:12px 18px;border-bottom:1px solid var(--hair);display:flex;align-items:center;gap:12px;">
+          <div style="display:flex;gap:6px;"><span style="width:10px;height:10px;border-radius:50%;background:#FF5F57;"></span><span style="width:10px;height:10px;border-radius:50%;background:#FEBC2E;"></span><span style="width:10px;height:10px;border-radius:50%;background:#28C840;"></span></div>
+          <div style="flex:1;text-align:center;font-family:var(--mono);font-size:11px;color:var(--muted);">distrute.app / campaigns / hr-saas-q1</div>
+          <div style="font-family:var(--mono);font-size:10px;letter-spacing:0.1em;text-transform:uppercase;color:#1D9E75;">● Live</div>
+        </div>
+        <!-- App body -->
+        <div style="display:grid;grid-template-columns:240px 1fr;min-height:540px;" class="app-body">
+          <aside style="border-right:1px solid var(--hair);padding:20px;background:var(--cream);">
+            <div class="eyebrow mb-16">Workspace</div>
+            <div style="display:flex;flex-direction:column;gap:4px;font-size:13px;">
+              <div style="padding:8px 10px;border-radius:5px;background:var(--paper);font-weight:500;">▸ Campaigns</div>
+              <div style="padding:8px 10px;border-radius:5px;color:var(--muted);">Marketplace</div>
+              <div style="padding:8px 10px;border-radius:5px;color:var(--muted);">Inbox</div>
+              <div style="padding:8px 10px;border-radius:5px;color:var(--muted);">Reports</div>
+              <div style="padding:8px 10px;border-radius:5px;color:var(--muted);">Settings</div>
+            </div>
+            <div class="eyebrow mt-32 mb-16">Filters</div>
+            <div style="display:flex;flex-direction:column;gap:8px;font-size:12px;color:var(--muted);">
+              <label style="display:flex;align-items:center;gap:8px;"><span style="width:12px;height:12px;border-radius:3px;border:1px solid var(--hair-strong);background:#1D9E75;"></span> LinkedIn</label>
+              <label style="display:flex;align-items:center;gap:8px;"><span style="width:12px;height:12px;border-radius:3px;border:1px solid var(--hair-strong);background:#1D9E75;"></span> Newsletter</label>
+              <label style="display:flex;align-items:center;gap:8px;"><span style="width:12px;height:12px;border-radius:3px;border:1px solid var(--hair-strong);"></span> Reddit</label>
+              <label style="display:flex;align-items:center;gap:8px;"><span style="width:12px;height:12px;border-radius:3px;border:1px solid var(--hair-strong);"></span> Podcast</label>
+              <label style="display:flex;align-items:center;gap:8px;"><span style="width:12px;height:12px;border-radius:3px;border:1px solid var(--hair-strong);"></span> Twitter</label>
+            </div>
+          </aside>
+          <main style="padding:24px;">
+            <div class="flex justify-between items-center mb-24">
+              <div>
+                <div class="eyebrow mb-8">Campaign · Q1 launch</div>
+                <h3 style="font-family:var(--serif);font-size:28px;">HR SaaS — TA &amp; recruiter distribution</h3>
+              </div>
+              <button style="padding:10px 18px;background:#1D9E75;color:var(--paper);border:none;border-radius:999px;font-size:13px;font-weight:500;cursor:pointer;">Launch →</button>
+            </div>
+            <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:20px;" class="stat-grid">
+              <div style="padding:14px;background:var(--cream);border-radius:6px;"><div class="eyebrow">Creators</div><div style="font-family:var(--serif);font-size:28px;">24</div></div>
+              <div style="padding:14px;background:var(--cream);border-radius:6px;"><div class="eyebrow">Reach</div><div style="font-family:var(--serif);font-size:28px;">412K</div></div>
+              <div style="padding:14px;background:var(--cream);border-radius:6px;"><div class="eyebrow">Budget</div><div style="font-family:var(--serif);font-size:28px;">₹3.2L</div></div>
+              <div style="padding:14px;background:var(--cream);border-radius:6px;"><div class="eyebrow">ETA</div><div style="font-family:var(--serif);font-size:28px;">14d</div></div>
+            </div>
+
+            <div class="eyebrow mb-12">Selected creators · 4 of 24</div>
+            <div style="display:flex;flex-direction:column;gap:8px;">
+              <div style="display:grid;grid-template-columns:auto 1fr auto auto;gap:14px;align-items:center;padding:12px;background:var(--cream);border-radius:6px;">
+                <div style="width:36px;height:36px;border-radius:50%;background:#1D9E75;color:var(--paper);display:grid;place-items:center;font-family:var(--serif);font-style:italic;">a</div>
+                <div><div style="font-size:13px;font-weight:500;">@ankitbuilds</div><div style="font-size:11px;color:var(--muted);">LinkedIn · 28K · AI/Automation</div></div>
+                <div style="font-family:var(--mono);font-size:11px;color:var(--muted);">CTR 4.2%</div>
+                <div style="font-family:var(--mono);font-size:11px;color:var(--ink);font-weight:500;">₹35,000</div>
+              </div>
+              <div style="display:grid;grid-template-columns:auto 1fr auto auto;gap:14px;align-items:center;padding:12px;background:var(--cream);border-radius:6px;">
+                <div style="width:36px;height:36px;border-radius:50%;background:var(--ink);color:var(--paper);display:grid;place-items:center;font-family:var(--serif);font-style:italic;">b</div>
+                <div><div style="font-size:13px;font-weight:500;">b2b-weekly.co</div><div style="font-size:11px;color:var(--muted);">Newsletter · 12K · SaaS Ops</div></div>
+                <div style="font-family:var(--mono);font-size:11px;color:var(--muted);">Open 38%</div>
+                <div style="font-family:var(--mono);font-size:11px;color:var(--ink);font-weight:500;">₹95,000</div>
+              </div>
+              <div style="display:grid;grid-template-columns:auto 1fr auto auto;gap:14px;align-items:center;padding:12px;background:var(--cream);border-radius:6px;">
+                <div style="width:36px;height:36px;border-radius:50%;background:#1D9E75;color:var(--paper);display:grid;place-items:center;font-family:var(--serif);font-style:italic;">m</div>
+                <div><div style="font-size:13px;font-weight:500;">@meera_recruits</div><div style="font-size:11px;color:var(--muted);">LinkedIn · 18K · HR Tech</div></div>
+                <div style="font-family:var(--mono);font-size:11px;color:var(--muted);">CTR 5.8%</div>
+                <div style="font-family:var(--mono);font-size:11px;color:var(--ink);font-weight:500;">₹22,000</div>
+              </div>
+              <div style="display:grid;grid-template-columns:auto 1fr auto auto;gap:14px;align-items:center;padding:12px;background:var(--cream);border-radius:6px;">
+                <div style="width:36px;height:36px;border-radius:50%;background:var(--ink);color:var(--paper);display:grid;place-items:center;font-family:var(--serif);font-style:italic;">p</div>
+                <div><div style="font-size:13px;font-weight:500;">peopleops.fm</div><div style="font-size:11px;color:var(--muted);">Podcast · 8K · HR Leaders</div></div>
+                <div style="font-family:var(--mono);font-size:11px;color:var(--muted);">DL 6K</div>
+                <div style="font-family:var(--mono);font-size:11px;color:var(--ink);font-weight:500;">₹65,000</div>
+              </div>
+            </div>
+            <div style="margin-top:12px;padding:12px;border:1px dashed var(--hair-strong);border-radius:6px;text-align:center;color:var(--muted);font-size:13px;">+ 20 more creators in this campaign</div>
+          </main>
+        </div>
+      </div>
+    </div>
+    <div class="text-center mt-24 small muted" style="font-family:var(--mono);letter-spacing:0.08em;text-transform:uppercase;">Mock UI · final product in design</div>
+    <style>@media(max-width:800px){.app-body{grid-template-columns:1fr !important;} .stat-grid{grid-template-columns:1fr 1fr !important;}}</style>
+  </div>
+</section>
+
+<!-- TWO SIDES -->
+<section class="section hairline">
+  <div class="container">
+    <div class="section-head">
+      <div><div class="eyebrow"><span style="color:#1D9E75">§ 01</span> &nbsp;/&nbsp; Two sides</div></div>
+      <h2 class="h1" style="max-width:18ch;">Built for <span class="italic-serif" style="color:#1D9E75;">both sides</span> of B2B distribution.</h2>
+    </div>
+    <div class="grid grid-2" style="gap: 0; border-top:1px solid var(--hair); border-left:1px solid var(--hair);">
+      <div style="padding:40px;border-right:1px solid var(--hair);border-bottom:1px solid var(--hair);background:var(--paper);">
+        <div class="eyebrow" style="color:#1D9E75;">For SaaS founders</div>
+        <h3 class="h3 mt-16">Your distribution dashboard</h3>
+        <ul style="list-style:none;padding:0;margin:24px 0 0;display:flex;flex-direction:column;gap:14px;">
+          <li class="body" style="display:flex;gap:12px;"><span style="color:#1D9E75;font-family:var(--mono);font-size:11px;letter-spacing:0.12em;">→</span><span>Search creators by channel, niche, audience size</span></li>
+          <li class="body" style="display:flex;gap:12px;"><span style="color:#1D9E75;font-family:var(--mono);font-size:11px;letter-spacing:0.12em;">→</span><span>Build campaign collections across multiple channels</span></li>
+          <li class="body" style="display:flex;gap:12px;"><span style="color:#1D9E75;font-family:var(--mono);font-size:11px;letter-spacing:0.12em;">→</span><span>Launch and manage everything from one dashboard</span></li>
+          <li class="body" style="display:flex;gap:12px;"><span style="color:#1D9E75;font-family:var(--mono);font-size:11px;letter-spacing:0.12em;">→</span><span>Track performance across LinkedIn, newsletters, Reddit, more</span></li>
+        </ul>
+      </div>
+      <div style="padding:40px;border-right:1px solid var(--hair);border-bottom:1px solid var(--hair);background:var(--ink);color:var(--paper);">
+        <div class="eyebrow" style="color:#2BC18F;">For B2B creators</div>
+        <h3 class="h3 mt-16" style="color:var(--paper)">Inbound campaign requests</h3>
+        <ul style="list-style:none;padding:0;margin:24px 0 0;display:flex;flex-direction:column;gap:14px;">
+          <li class="body" style="display:flex;gap:12px;color:rgba(246,244,238,0.85)"><span style="color:#2BC18F;font-family:var(--mono);font-size:11px;">→</span><span>Get discovered by SaaS brands looking for your audience</span></li>
+          <li class="body" style="display:flex;gap:12px;color:rgba(246,244,238,0.85)"><span style="color:#2BC18F;font-family:var(--mono);font-size:11px;">→</span><span>List channels — LinkedIn, podcast, newsletter, Twitter, Reddit</span></li>
+          <li class="body" style="display:flex;gap:12px;color:rgba(246,244,238,0.85)"><span style="color:#2BC18F;font-family:var(--mono);font-size:11px;">→</span><span>Set rates, get inbound campaign requests</span></li>
+          <li class="body" style="display:flex;gap:12px;color:rgba(246,244,238,0.85)"><span style="color:#2BC18F;font-family:var(--mono);font-size:11px;">→</span><span>Work with brands that understand B2B</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="section" style="background:var(--cream);">
+  <div class="container">
+    <div class="section-head">
+      <div><div class="eyebrow"><span style="color:#1D9E75">§ 02</span> &nbsp;/&nbsp; How it works</div></div>
+      <h2 class="h1" style="max-width:18ch;">Five steps from <span class="italic-serif">brief</span> to launched.</h2>
+    </div>
+    <ol style="list-style:none;padding:0;margin:0;display:grid;grid-template-columns: repeat(5, 1fr);border-top:1px solid var(--hair);border-left:1px solid var(--hair);" class="proc-grid">
+      <li style="padding:28px;border-right:1px solid var(--hair);border-bottom:1px solid var(--hair);min-height:200px;background:var(--paper);"><div class="eyebrow" style="color:#1D9E75;">01</div><h3 style="font-family:var(--serif);font-size:22px;margin-top:14px;line-height:1.2;">Define campaign</h3><p class="small muted mt-8">Goal, ICP, budget, channels.</p></li>
+      <li style="padding:28px;border-right:1px solid var(--hair);border-bottom:1px solid var(--hair);min-height:200px;background:var(--paper);"><div class="eyebrow" style="color:#1D9E75;">02</div><h3 style="font-family:var(--serif);font-size:22px;margin-top:14px;line-height:1.2;">Browse marketplace</h3><p class="small muted mt-8">Filter by channel, niche, size.</p></li>
+      <li style="padding:28px;border-right:1px solid var(--hair);border-bottom:1px solid var(--hair);min-height:200px;background:var(--paper);"><div class="eyebrow" style="color:#1D9E75;">03</div><h3 style="font-family:var(--serif);font-size:22px;margin-top:14px;line-height:1.2;">Build collection</h3><p class="small muted mt-8">Lock in 5–50 creators.</p></li>
+      <li style="padding:28px;border-right:1px solid var(--hair);border-bottom:1px solid var(--hair);min-height:200px;background:var(--paper);"><div class="eyebrow" style="color:#1D9E75;">04</div><h3 style="font-family:var(--serif);font-size:22px;margin-top:14px;line-height:1.2;">Launch</h3><p class="small muted mt-8">All channels, one click.</p></li>
+      <li style="padding:28px;border-right:1px solid var(--hair);border-bottom:1px solid var(--hair);min-height:200px;background:var(--paper);"><div class="eyebrow" style="color:#1D9E75;">05</div><h3 style="font-family:var(--serif);font-size:22px;margin-top:14px;line-height:1.2;">Track results</h3><p class="small muted mt-8">Reach, CTR, signups, all in one place.</p></li>
+    </ol>
+    <style>@media(max-width:1100px){.proc-grid{grid-template-columns:repeat(2,1fr) !important;}}@media(max-width:600px){.proc-grid{grid-template-columns:1fr !important;}}</style>
+  </div>
+</section>
+
+<!-- THE TDL ADVANTAGE -->
+<section class="section">
+  <div class="container">
+    <div style="display:grid;grid-template-columns:1fr 2fr;gap:clamp(32px,5vw,80px);" class="adv-grid">
+      <div><div class="eyebrow"><span style="color:#1D9E75">§ 03</span> &nbsp;/&nbsp; Why Distrute</div></div>
+      <div>
+        <h2 class="h1" style="max-width:18ch;">Most influencer marketplaces were built for <span class="italic-serif">D2C</span>.</h2>
+        <p class="lede mt-32" style="max-width:60ch;">
+          Distrute was built by people who have run SaaS distribution campaigns. We know which channels work, which creators actually drive signups, and what a real B2B campaign looks like.
+        </p>
+        <p class="body muted mt-16" style="max-width:60ch;">That's the difference. Skincare creators don't sell SaaS. We don't pretend they do.</p>
+      </div>
+    </div>
+    <style>@media(max-width:900px){.adv-grid{grid-template-columns:1fr !important;}}</style>
+  </div>
+</section>
+
+<!-- WAITLIST -->
+<section id="waitlist" class="section" style="background:var(--ink);color:var(--paper);">
+  <div class="container">
+    <div class="section-head">
+      <div><div class="eyebrow" style="color:rgba(246,244,238,0.5)"><span style="color:#2BC18F">§ 04</span> &nbsp;/&nbsp; Early access</div></div>
+      <h2 class="h1" style="color:var(--paper);max-width:20ch;">Distrute is in early access. <span class="italic-serif" style="color:#2BC18F">Join the waitlist.</span></h2>
+    </div>
+    <div class="grid grid-2" style="gap:24px;">
+      <form style="background:#121C16;border:1px solid rgba(246,244,238,0.12);border-radius:10px;padding:32px;">
+        <div class="eyebrow mb-24" style="color:#2BC18F;">I'm a SaaS founder</div>
+        <div class="field mb-16"><label>Name</label><input type="text" placeholder="Vanshika Garg" style="background:var(--ink);border-color:rgba(246,244,238,0.18);color:var(--paper);" /></div>
+        <div class="field mb-16"><label>Email</label><input type="email" placeholder="you@yoursaas.com" style="background:var(--ink);border-color:rgba(246,244,238,0.18);color:var(--paper);" /></div>
+        <div class="field mb-24"><label>Product / company</label><input type="text" placeholder="Your SaaS" style="background:var(--ink);border-color:rgba(246,244,238,0.18);color:var(--paper);" /></div>
+        <button type="button" class="btn w-full" style="background:#1D9E75;justify-content:center;">Get early access <span class="arrow">→</span></button>
+      </form>
+      <form style="background:#121C16;border:1px solid rgba(246,244,238,0.12);border-radius:10px;padding:32px;">
+        <div class="eyebrow mb-24" style="color:#2BC18F;">I'm a creator</div>
+        <div class="field mb-16"><label>Name / handle</label><input type="text" placeholder="@yourhandle" style="background:var(--ink);border-color:rgba(246,244,238,0.18);color:var(--paper);" /></div>
+        <div class="field mb-16"><label>Email</label><input type="email" placeholder="you@email.com" style="background:var(--ink);border-color:rgba(246,244,238,0.18);color:var(--paper);" /></div>
+        <div class="field mb-24"><label>Channel · niche · size</label><input type="text" placeholder="LinkedIn · SaaS · 12K" style="background:var(--ink);border-color:rgba(246,244,238,0.18);color:var(--paper);" /></div>
+        <button type="button" class="btn btn-ghost w-full" style="border-color:rgba(246,244,238,0.3);color:var(--paper);justify-content:center;">List my channel <span class="arrow">→</span></button>
+      </form>
+    </div>
+    <p class="small mt-32" style="color:rgba(246,244,238,0.6);">Distrute is currently in early access. We'll reach out when there's a spot for you.</p>
+  </div>
+</section>
+
+<div id="footer-host"></div>
+<script src="shared.js"></script>
+<script>TDL.mountChrome('distrute.html');</script>
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script type="text/babel" src="tweaks-panel.jsx"></script>
+<script type="text/babel" src="tdl-tweaks.jsx"></script>
+</body>
+</html>

@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Contact — The Distribution Lab</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Fraunces:ital,wght@0,400;0,500;1,400&family=EB+Garamond:ital,wght@0,400;1,400&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="nav-host"></div>
+
+<header class="section">
+  <div class="container">
+    <div class="eyebrow mb-32"><span style="color:var(--forest)">●</span>&nbsp; Contact &nbsp;/&nbsp; Let's talk</div>
+    <h1 class="display" style="max-width:14ch;">Let's figure out your <span class="italic-serif" style="color:var(--forest)">distribution</span> together.</h1>
+    <p class="lede mt-32" style="max-width:60ch;">Book a free 30-minute discovery call. No pitch deck. Just a real conversation about your SaaS and what distribution looks like for you.</p>
+  </div>
+</header>
+
+<!-- CALENDLY + FORM -->
+<section class="section-tight">
+  <div class="container">
+    <div style="display:grid;grid-template-columns:1.1fr 0.9fr;gap:clamp(32px,4vw,56px);" class="cnt-grid">
+      <!-- Calendly mock -->
+      <div style="background:var(--cream);border:1px solid var(--hair);border-radius:14px;padding:clamp(20px,3vw,36px);">
+        <div class="flex justify-between items-center mb-24">
+          <div>
+            <div class="eyebrow mb-8">Free 30-min discovery call</div>
+            <h2 class="h3" style="font-size:28px;">Pick a time</h2>
+          </div>
+          <div style="font-family:var(--mono);font-size:11px;color:var(--muted);">via Calendly</div>
+        </div>
+        <div style="background:var(--paper);border:1px solid var(--hair);border-radius:10px;padding:24px;">
+          <div class="flex justify-between mb-16" style="font-family:var(--serif);font-size:22px;">
+            <span>← May 2026</span>
+            <span>→</span>
+          </div>
+          <div style="display:grid;grid-template-columns:repeat(7,1fr);gap:6px;font-family:var(--mono);font-size:11px;text-align:center;color:var(--muted);">
+            <div>S</div><div>M</div><div>T</div><div>W</div><div>T</div><div>F</div><div>S</div>
+          </div>
+          <div id="cal-grid" style="display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin-top:6px;"></div>
+          <div class="eyebrow mt-24 mb-12">Available · Tue, May 12</div>
+          <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px;">
+            <button class="time-btn">10:00</button>
+            <button class="time-btn">11:30</button>
+            <button class="time-btn">14:00</button>
+            <button class="time-btn">15:30</button>
+            <button class="time-btn active">17:00</button>
+            <button class="time-btn">18:30</button>
+          </div>
+          <button class="btn w-full mt-16" style="justify-content:center;">Confirm 17:00 IST · 30 min <span class="arrow">→</span></button>
+        </div>
+      </div>
+
+      <!-- Form -->
+      <div>
+        <div class="eyebrow mb-12">Or — write to me</div>
+        <h2 class="h3" style="font-size:28px;">Tell me about your SaaS.</h2>
+        <p class="body muted mt-16">For people who don't want to book a call yet. I'll reply within 24 hours.</p>
+        <div class="flex flex-col gap-16 mt-32">
+          <div class="field"><label>Name</label><input type="text" placeholder="Your name" /></div>
+          <div class="field"><label>Email</label><input type="email" placeholder="you@yoursaas.com" /></div>
+          <div class="field"><label>Company / product</label><input type="text" /></div>
+          <div class="field"><label>Stage</label>
+            <select>
+              <option>Pre-launch</option><option>Early</option><option>Growing</option><option>Scaling</option>
+            </select>
+          </div>
+          <div class="field"><label>Biggest distribution challenge</label><textarea placeholder="What's not working? What have you tried?"></textarea></div>
+          <div class="field"><label>How did you find TDL?</label><input type="text" placeholder="LinkedIn, referral, search…" /></div>
+          <button class="btn" style="justify-content:center;">Send message <span class="arrow">→</span></button>
+        </div>
+      </div>
+    </div>
+    <style>
+      @media(max-width:900px){.cnt-grid{grid-template-columns:1fr !important;}}
+      .time-btn { padding:10px;background:var(--cream);border:1px solid var(--hair);border-radius:6px;font-family:var(--mono);font-size:12px;cursor:pointer;color:var(--ink);transition:all 0.15s; }
+      .time-btn:hover { border-color:var(--forest); color:var(--forest); }
+      .time-btn.active { background:var(--ink); color:var(--paper); border-color:var(--ink); }
+      .cal-day { padding:8px 0;border-radius:6px;font-family:var(--mono);font-size:13px;text-align:center;cursor:pointer;color:var(--ink);background:transparent; border:1px solid transparent;}
+      .cal-day:hover{border-color:var(--hair-strong);}
+      .cal-day.muted{color:var(--muted);opacity:0.4;cursor:default;}
+      .cal-day.muted:hover{border-color:transparent;}
+      .cal-day.selected{background:var(--forest);color:var(--paper);}
+    </style>
+    <script>
+      // Build a faux calendar
+      (function(){
+        const grid = document.getElementById('cal-grid');
+        if(!grid) return;
+        const start = 4; // first day offset
+        const days = 31;
+        const today = 12;
+        const muted = new Set([3, 4, 10, 11, 17, 18, 24, 25, 31]); // weekends-ish
+        for (let i = 0; i < start; i++) grid.appendChild(Object.assign(document.createElement('div'),{className:'cal-day muted',textContent:''}));
+        for (let d = 1; d <= days; d++) {
+          const el = document.createElement('div');
+          el.className = 'cal-day' + (muted.has(d) ? ' muted' : '') + (d === today ? ' selected' : '');
+          el.textContent = d;
+          grid.appendChild(el);
+        }
+      })();
+    </script>
+  </div>
+</section>
+
+<!-- WHAT HAPPENS NEXT -->
+<section class="section hairline" style="background:var(--cream);">
+  <div class="container">
+    <div class="section-head">
+      <div><div class="eyebrow"><span style="color:var(--forest)">§</span> What happens next</div></div>
+      <h2 class="h1" style="max-width:18ch;">Three steps. <span class="italic-serif">Zero pressure.</span></h2>
+    </div>
+    <div class="grid grid-3" style="gap:0;border-left:1px solid var(--hair);border-top:1px solid var(--hair);">
+      <div style="padding:36px;border-right:1px solid var(--hair);border-bottom:1px solid var(--hair);background:var(--paper);min-height:240px;">
+        <div class="eyebrow mb-12">01</div>
+        <h3 class="h3">Book or write</h3>
+        <p class="body muted mt-12">Pick a time on the calendar, or send a message via the form. Either works.</p>
+      </div>
+      <div style="padding:36px;border-right:1px solid var(--hair);border-bottom:1px solid var(--hair);background:var(--paper);min-height:240px;">
+        <div class="eyebrow mb-12">02</div>
+        <h3 class="h3">I review &amp; confirm</h3>
+        <p class="body muted mt-12">I read what you sent, look at your product, and confirm the call within 24 hours. Sometimes I'll send a quick prep doc.</p>
+      </div>
+      <div style="padding:36px;border-right:1px solid var(--hair);border-bottom:1px solid var(--hair);background:var(--paper);min-height:240px;">
+        <div class="eyebrow mb-12">03</div>
+        <h3 class="h3">30 min, real talk</h3>
+        <p class="body muted mt-12">Your product, your current distribution, what you're trying to achieve. No commitment. No pitch deck. Whether we work together or not.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ELSEWHERE -->
+<section class="section">
+  <div class="container">
+    <div class="eyebrow mb-24"><span style="color:var(--forest)">§</span> Or find me elsewhere</div>
+    <ul class="hair-list">
+      <li><span class="num">LI</span><span style="font-family:var(--serif);font-size:24px;">linkedin.com/in/vanshikagarg</span><span style="font-family:var(--mono);font-size:11px;color:var(--muted);">↗ Visit</span></li>
+      <li><span class="num">X</span><span style="font-family:var(--serif);font-size:24px;">@vanshika_writes</span><span style="font-family:var(--mono);font-size:11px;color:var(--muted);">↗ Visit</span></li>
+      <li><span class="num">IG</span><span style="font-family:var(--serif);font-size:24px;">@vanshika.tdl</span><span style="font-family:var(--mono);font-size:11px;color:var(--muted);">↗ Visit</span></li>
+      <li><span class="num">EM</span><span style="font-family:var(--serif);font-size:24px;">hello@thedistributionlab.com</span><span style="font-family:var(--mono);font-size:11px;color:var(--muted);">↗ Email</span></li>
+    </ul>
+  </div>
+</section>
+
+<div id="footer-host"></div>
+<script src="shared.js"></script>
+<script>TDL.mountChrome('contact.html');</script>
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script type="text/babel" src="tweaks-panel.jsx"></script>
+<script type="text/babel" src="tdl-tweaks.jsx"></script>
+</body>
+</html>

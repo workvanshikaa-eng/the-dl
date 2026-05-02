@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Free Tools — The Distribution Lab</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Fraunces:ital,wght@0,400;0,500;1,400&family=EB+Garamond:ital,wght@0,400;1,400&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="nav-host"></div>
+
+<header class="section">
+  <div class="container">
+    <div class="eyebrow mb-32"><span style="color:var(--forest)">●</span>&nbsp; Free Tools &nbsp;/&nbsp; Built by TDL, free forever</div>
+    <h1 class="display" style="max-width:14ch;">Three free tools for <span class="italic-serif" style="color:var(--forest)">SaaS founders</span>.</h1>
+    <p class="lede mt-32" style="max-width:60ch;">No email walls. No "premium" tier. Just useful things that demonstrate how I think about distribution.</p>
+  </div>
+</header>
+
+<!-- TOOL INDEX -->
+<section class="section-tight hairline" style="background:var(--cream);border-bottom:1px solid var(--hair);">
+  <div class="container">
+    <ul class="hair-list">
+      <li><span class="num">T · 01</span><span><a href="#auditor"><span style="font-family:var(--serif);font-size:26px;">LinkedIn Profile Auditor</span></a><div class="small muted mt-8">10 questions · score across 6 dimensions · personalised recommendations</div></span><span style="font-family:var(--mono);font-size:11px;color:var(--forest);">Try ↗</span></li>
+      <li><span class="num">T · 02</span><span><a href="#selector"><span style="font-family:var(--serif);font-size:26px;">Distribution Channel Selector</span></a><div class="small muted mt-8">5 questions · top 2–3 channels for your SaaS · with reasoning</div></span><span style="font-family:var(--mono);font-size:11px;color:var(--forest);">Try ↗</span></li>
+      <li><span class="num">T · 03</span><span><a href="#ideas"><span style="font-family:var(--serif);font-size:26px;">Founder Content Idea Generator</span></a><div class="small muted mt-8">10 LinkedIn post ideas across the TDL content buckets · powered by AI</div></span><span style="font-family:var(--mono);font-size:11px;color:var(--forest);">Try ↗</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- TOOL 1: AUDITOR -->
+<section id="auditor" class="section">
+  <div class="container">
+    <div class="section-head">
+      <div><div class="eyebrow"><span style="color:var(--forest)">T · 01</span></div></div>
+      <h2 class="h1" style="max-width:18ch;">LinkedIn Profile <span class="italic-serif" style="color:var(--forest)">Auditor</span>.</h2>
+    </div>
+    <div id="auditor-app" style="background:var(--cream);border:1px solid var(--hair);border-radius:14px;padding:clamp(24px,4vw,48px);min-height:400px;"></div>
+  </div>
+</section>
+
+<!-- TOOL 2: SELECTOR -->
+<section id="selector" class="section hairline" style="background:var(--ink);color:var(--paper);">
+  <div class="container">
+    <div class="section-head">
+      <div><div class="eyebrow" style="color:rgba(246,244,238,0.5)"><span style="color:var(--moss-2)">T · 02</span></div></div>
+      <h2 class="h1" style="color:var(--paper);max-width:18ch;">Channel <span class="italic-serif" style="color:var(--moss-2)">Selector</span>.</h2>
+    </div>
+    <div id="selector-app" style="background:#121C16;border:1px solid rgba(246,244,238,0.12);border-radius:14px;padding:clamp(24px,4vw,48px);min-height:400px;color:var(--paper);"></div>
+  </div>
+</section>
+
+<!-- TOOL 3: IDEAS -->
+<section id="ideas" class="section">
+  <div class="container">
+    <div class="section-head">
+      <div><div class="eyebrow"><span style="color:var(--forest)">T · 03</span></div></div>
+      <h2 class="h1" style="max-width:18ch;">Founder Content <span class="italic-serif" style="color:var(--forest)">Idea Generator</span>.</h2>
+    </div>
+    <div id="ideas-app" style="background:var(--cream);border:1px solid var(--hair);border-radius:14px;padding:clamp(24px,4vw,48px);min-height:400px;"></div>
+  </div>
+</section>
+
+<section class="section" style="background:var(--forest);color:var(--paper);">
+  <div class="container">
+    <div style="display:grid;grid-template-columns:1fr auto;gap:48px;align-items:center;" class="cta-grid">
+      <h2 class="display" style="color:var(--paper);max-width:14ch;">Want these run for you, not by you?</h2>
+      <a href="contact.html" class="btn" style="background:var(--paper);color:var(--ink);padding:22px 32px;">Book a call <span class="arrow">→</span></a>
+    </div>
+    <style>@media(max-width:800px){.cta-grid{grid-template-columns:1fr !important;}}</style>
+  </div>
+</section>
+
+<div id="footer-host"></div>
+<script src="shared.js"></script>
+<script>TDL.mountChrome('tools.html');</script>
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script type="text/babel" src="tools-apps.jsx"></script>
+<script type="text/babel" src="tweaks-panel.jsx"></script>
+<script type="text/babel" src="tdl-tweaks.jsx"></script>
+</body>
+</html>

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Free LinkedIn Audit — The Distribution Lab</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Fraunces:ital,wght@0,400;0,500;1,400&family=EB+Garamond:ital,wght@0,400;1,400&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="nav-host"></div>
+
+<header class="section">
+  <div class="container">
+    <div style="display:grid;grid-template-columns:1.2fr 1fr;gap:clamp(32px,5vw,80px);align-items:center;" class="la">
+      <div>
+        <div class="eyebrow mb-32"><span style="color:var(--forest)">●</span>&nbsp; Free Offer &nbsp;/&nbsp; Limited slots</div>
+        <h1 class="display" style="max-width:14ch;">A free, <span class="italic-serif" style="color:var(--forest)">human-written</span> LinkedIn audit. From me.</h1>
+        <p class="lede mt-32" style="max-width:50ch;">Paste your LinkedIn URL. I'll record a 10-minute Loom going through your profile, cadence, content, audience, and outbound — with specific things to fix this week.</p>
+        <div class="flex gap-12 mt-32 flex-wrap">
+          <a href="#audit-form" class="btn">Get my free audit <span class="arrow">→</span></a>
+          <a href="tools.html#auditor" class="btn btn-ghost">Or self-audit (instant)</a>
+        </div>
+        <div class="mt-32" style="font-family:var(--mono);font-size:11px;letter-spacing:0.1em;text-transform:uppercase;color:var(--muted);">5 audits per week · No cost · No sales call required</div>
+      </div>
+      <div style="position:relative;">
+        <div class="photo-ph" style="aspect-ratio:1/1;min-height:380px;"><div class="ph-label">Loom thumbnail · audit recording</div></div>
+        <div style="position:absolute;top:-16px;right:-16px;background:var(--forest);color:var(--paper);padding:14px 18px;border-radius:8px;font-family:var(--mono);font-size:11px;letter-spacing:0.1em;text-transform:uppercase;">~10 min Loom</div>
+      </div>
+    </div>
+    <style>@media(max-width:900px){.la{grid-template-columns:1fr !important;}}</style>
+  </div>
+</header>
+
+<!-- WHAT YOU GET -->
+<section class="section hairline" style="background:var(--cream);">
+  <div class="container">
+    <div class="section-head">
+      <div><div class="eyebrow"><span style="color:var(--forest)">§</span> What's in the audit</div></div>
+      <h2 class="h1" style="max-width:18ch;">Six dimensions. <span class="italic-serif">Specific fixes.</span> Not vibes.</h2>
+    </div>
+    <div class="grid grid-3" style="gap:0;border-left:1px solid var(--hair);border-top:1px solid var(--hair);">
+      <div style="padding:32px;border-right:1px solid var(--hair);border-bottom:1px solid var(--hair);background:var(--paper);min-height:200px;"><div class="eyebrow mb-12">01</div><h3 class="h3">Headline &amp; About</h3><p class="small muted mt-12">Is it scannable? Does it pre-qualify your ICP?</p></div>
+      <div style="padding:32px;border-right:1px solid var(--hair);border-bottom:1px solid var(--hair);background:var(--paper);min-height:200px;"><div class="eyebrow mb-12">02</div><h3 class="h3">Posting cadence</h3><p class="small muted mt-12">Are you posting enough? At the right time? In the right format?</p></div>
+      <div style="padding:32px;border-right:1px solid var(--hair);border-bottom:1px solid var(--hair);background:var(--paper);min-height:200px;"><div class="eyebrow mb-12">03</div><h3 class="h3">Content quality</h3><p class="small muted mt-12">Hooks, specifics, CTAs. The line-by-line stuff.</p></div>
+      <div style="padding:32px;border-right:1px solid var(--hair);border-bottom:1px solid var(--hair);background:var(--paper);min-height:200px;"><div class="eyebrow mb-12">04</div><h3 class="h3">Audience quality</h3><p class="small muted mt-12">Who's actually following you? The ghost-follower problem.</p></div>
+      <div style="padding:32px;border-right:1px solid var(--hair);border-bottom:1px solid var(--hair);background:var(--paper);min-height:200px;"><div class="eyebrow mb-12">05</div><h3 class="h3">Outbound activity</h3><p class="small muted mt-12">Comments, DMs, requests. The other half of LinkedIn.</p></div>
+      <div style="padding:32px;border-right:1px solid var(--hair);border-bottom:1px solid var(--hair);background:var(--paper);min-height:200px;"><div class="eyebrow mb-12">06</div><h3 class="h3">3 things to fix this week</h3><p class="small muted mt-12">The one-page action list. Prioritised. Specific.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- FORM -->
+<section id="audit-form" class="section">
+  <div class="container">
+    <div style="max-width:640px;margin:0 auto;">
+      <div class="eyebrow mb-12"><span style="color:var(--forest)">§</span> Request your audit</div>
+      <h2 class="h1 mb-32">Paste your LinkedIn. <span class="italic-serif">That's it.</span></h2>
+      <div class="flex flex-col gap-16">
+        <div class="field"><label>Name</label><input type="text" placeholder="Your name" /></div>
+        <div class="field"><label>Email</label><input type="email" placeholder="you@yoursaas.com" /></div>
+        <div class="field"><label>LinkedIn URL</label><input type="url" placeholder="https://linkedin.com/in/yourhandle" /></div>
+        <div class="field"><label>What's your SaaS &amp; ICP?</label><textarea placeholder="One sentence is plenty."></textarea></div>
+        <button class="btn" style="justify-content:center;">Send me my free audit <span class="arrow">→</span></button>
+      </div>
+      <p class="small muted mt-24">I'll send the Loom within 5 working days. If we're booked out, I'll email you the moment a slot opens.</p>
+    </div>
+  </div>
+</section>
+
+<div id="footer-host"></div>
+<script src="shared.js"></script>
+<script>TDL.mountChrome('linkedin-audit.html');</script>
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script type="text/babel" src="tweaks-panel.jsx"></script>
+<script type="text/babel" src="tdl-tweaks.jsx"></script>
+</body>
+</html>
